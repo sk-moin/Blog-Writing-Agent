@@ -1,0 +1,16 @@
+streamlit
+pandas
+langgraph
+langchain
+langchain-core
+langchain-openai
+python-dotenv
+pydantic
+requests
+tweepy
+openai
+google-generativeai
+langchain-tavily
+Pillow
+fastapi
+uvicorn
