@@ -1,4 +1,4 @@
-# 📝 Blog Writing & Publishing Agent
+# 📝 Content Writer & Publisher Agent
 
 An end-to-end **Agentic AI system** that autonomously generates, reviews, and publishes technical blogs using LLMs, LangGraph workflows and multi-platform integrations.
 
