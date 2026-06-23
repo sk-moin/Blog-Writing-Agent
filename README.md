@@ -51,8 +51,8 @@ The system is built using a **LangGraph-based pipeline**:
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/sk-moin/Blog-Writing-Agent.git
-cd Blog-Writing-Agent
+git clone https://github.com/sk-moin/Content-Writer-and-Publisher-Agent.git
+cd Content-Writer-and-Publisher-Agent
 ```
 ### 2. Create Virtual Environment
 ```bash
@@ -123,7 +123,7 @@ streamlit run app.py
 
 	
 ### 3. Create ECR repo to store/save docker image
-    - Save the URI: 412913487878.dkr.ecr.ap-south-1.amazonaws.com/blog-writing-agent
+    - Save the URI: 412913487878.dkr.ecr.ap-south-1.amazonaws.com/Content-Writer-and-Publisher-Agent
 
 	
 ### 4. Create EC2 machine (Ubuntu) 
